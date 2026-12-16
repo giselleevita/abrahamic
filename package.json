@@ -69,6 +69,9 @@
     "postcss": "8.5.26",
     "uuid": "14.0.0",
     "esbuild": "0.28.1",
-    "mysql2": "3.24.3"
+    "mysql2": "3.24.3",
+    "@prisma/config": {
+      "effect": "3.22.1"
+    }
   }
 }
